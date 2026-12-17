@@ -3,7 +3,7 @@
  * Plugin Name: LSX MCP
  * Plugin URI:  https://lightspeedwp.agency
  * Description: LightSpeed MCP setup helper and ability manager. Registers a read-only custom MCP testing server, Application Password compatibility for dev environments, and an admin dashboard at Tools → LightSpeed MCP.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Lightspeed WP
  * Author URI:  https://lightspeedwp.agency
  * License:     GPL-2.0-or-later
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 define( 'LSXMCPUI_OPTION',  'lsxmcpui_abilities' );
-define( 'LSXMCPUI_VERSION', '1.0.0' );
+define( 'LSXMCPUI_VERSION', '1.0.1' );
 
 // ─────────────────────────────────────────────────────────────────────────────
 // LIGHTSPEED MCP LAYER — modular includes

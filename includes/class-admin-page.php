@@ -1039,12 +1039,13 @@ class LSX_MCP_UI_Admin_Page {
 
 		<script>
 		document.addEventListener( 'DOMContentLoaded', function () {
-			var initialTab = <?php echo json_encode( $active_tab ); ?>;
+			var activeTabButton = document.querySelector( '.lsx-mcp-tab.active' );
+			var initialTab      = activeTabButton && activeTabButton.dataset.tab ? activeTabButton.dataset.tab : 'status';
 
 			function showTab( tabId, pushState ) {
 				document.querySelectorAll( '.lsx-mcp-tab' ).forEach( function ( b ) { b.classList.remove( 'active' ); } );
 				document.querySelectorAll( '.lsx-mcp-panel' ).forEach( function ( p ) { p.classList.remove( 'active' ); } );
-				var btn   = document.querySelector( '[data-tab="' + tabId + '"]' );
+				var btn   = document.querySelector( '.lsx-mcp-tabs [data-tab="' + tabId + '"]' );
 				var panel = document.getElementById( 'lsx-mcp-tab-' + tabId );
 				if ( btn )   btn.classList.add( 'active' );
 				if ( panel ) panel.classList.add( 'active' );
